@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph BIKECK – Administrateur du Travail et de la Prévoyance Sociale | Audit et ingénierie des ressources humaines</title>
+<meta name="description" content="Joseph BIKECK, Administrateur du Travail et de la Prévoyance Sociale (Cameroun), Chef de Bureau du Personnel Technique aux Services du Contrôle Supérieur de l'Etat. Spécialiste de l'audit et de l'ingénierie des ressources humaines, de l'audit social et de la prévoyance sociale. 18 ans d'expérience dans la Fonction publique camerounaise.">
+<meta name="author" content="Joseph BIKECK">
+<meta name="keywords" content="Joseph BIKECK, BIKECK Joseph, CONSUPE, Contrôle Supérieur de l'Etat, Administrateur du Travail, ressources humaines, audit social, audit de la GRH, sécurité sociale, Yaoundé, Cameroun">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Joseph BIKECK – Expert en gestion des ressources humaines et audit social">
+<meta property="og:description" content="Administrateur du Travail et de la Prévoyance Sociale, Services du Contrôle Supérieur de l'Etat, Yaoundé (Cameroun).">
+<meta property="og:locale" content="fr_FR">
+<!-- A COMPLETER apres mise en ligne : adresse definitive de la page -->
+<!-- <link rel="canonical" href="https://VOTRE-ADRESSE/"> -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Joseph BIKECK",
+  "alternateName": ["BIKECK Joseph", "Joseph Bikeck"],
+  "jobTitle": "Administrateur du Travail et de la Prévoyance Sociale – Chef de Bureau du Personnel Technique",
+  "worksFor": {
+    "@type": "GovernmentOrganization",
+    "name": "Services du Contrôle Supérieur de l'Etat (CONSUPE)",
+    "address": { "@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM" }
+  },
+  "address": { "@type": "PostalAddress", "addressLocality": "Yaoundé", "addressCountry": "CM" },
+  "nationality": { "@type": "Country", "name": "Cameroun" },
+  "alumniOf": [
+    { "@type": "EducationalOrganization", "name": "Ecole Nationale d'Administration et de Magistrature (ENAM), Yaoundé" },
+    { "@type": "CollegeOrUniversity", "name": "Université de Limoges" },
+    { "@type": "EducationalOrganization", "name": "International Centre for Information Systems and Audit (ICISA), Inde" }
+  ],
+  "award": ["Chevalier de l'Ordre du Mérite Camerounais, décerné par le Président de la République le 20 mai 2025", "Lettre de Félicitations du Ministre Délégué à la Présidence de la République chargé du Contrôle Supérieur de l'Etat (2026)"],
+  "knowsAbout": [
+    "Gestion des ressources humaines",
+    "Sécurité sociale",
+    "Relations professionnelles",
+    "Audit social",
+    "Audit de la gestion des ressources humaines dans le secteur public",
+    "Audit des entreprises publiques",
+    "Ingénierie des ressources humaines",
+    "Droit du travail",
+    "Rédaction de règlements intérieurs, statuts du personnel et tableaux de bord sociaux",
+    "Droit de l'environnement"
+  ],
+  "sameAs": [
+    "A COMPLETER : adresse de votre profil LinkedIn"
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#14213d; --ink-soft:#3d4a66; --muted:#6b7590;
+    --paper:#fbfaf7; --card:#ffffff; --line:#e4e1d8;
+    --accent:#0f6b4f; --gold:#b8892b;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+  .sans{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  header.hero{background:var(--ink);color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;
+    background:linear-gradient(90deg,#007a5e 0 33.3%,#ce1126 33.3% 66.6%,#fcd116 66.6% 100%)}
+  .hero-grid{display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:center}
+  .monogram{width:150px;height:150px;border-radius:50%;border:3px solid var(--gold);display:flex;align-items:center;justify-content:center;
+    font-size:54px;letter-spacing:2px;color:var(--gold);background:rgba(255,255,255,.04)}
+  .monogram img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+  h1{font-size:44px;line-height:1.1;margin:0 0 10px;font-weight:normal;letter-spacing:.5px}
+  h1 b{letter-spacing:2px}
+  .role{font-size:19px;color:#d9deea;margin:0 0 6px}
+  .org{font-size:15px;color:#aab3c8;margin:0 0 18px}
+  .badge{display:inline-block;font-size:13px;border:1px solid var(--gold);color:var(--gold);padding:5px 12px;border-radius:999px;margin:0 8px 8px 0}
+
+  nav.toc{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  nav.toc .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px;font-size:14px;white-space:nowrap}
+  nav.toc a{color:var(--ink-soft);text-decoration:none}
+  nav.toc a:hover{color:var(--accent)}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin:0 0 22px;font-weight:600}
+  .lead{font-size:20px;color:var(--ink-soft);max-width:760px}
+
+  .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .chip{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 18px;border-radius:6px}
+  .chip strong{display:block;font-size:16px;margin-bottom:4px}
+  .chip span{font-size:14px;color:var(--muted)}
+
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 28px 28px}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+  .when{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:1px}
+  .what{font-size:18px;margin:2px 0}
+  .where{font-size:15px;color:var(--muted)}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+  .card .when{display:block;margin-bottom:6px}
+  .card h3{font-size:17px;margin:0 0 6px;font-weight:600}
+  .card p{margin:0;font-size:15px;color:var(--ink-soft)}
+
+  .honour{display:flex;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px}
+  .medal{flex:0 0 64px;height:64px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f3d27a,var(--gold));display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px}
+
+  .contact{background:var(--ink);color:#fff;border:none}
+  .contact h2{color:var(--gold)}
+  .contact p{color:#d9deea}
+  .btn{display:inline-block;margin:6px 10px 6px 0;padding:10px 18px;border-radius:6px;border:1px solid var(--gold);color:#fff;text-decoration:none;font-size:15px}
+  .todo{background:#fff3cd;color:#7a5a00;padding:1px 6px;border-radius:3px;font-size:13px}
+
+  footer{padding:24px 0;font-size:13px;color:var(--muted);text-align:center}
+
+  @media (max-width:640px){
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .monogram{margin:0 auto;width:120px;height:120px;font-size:42px}
+    h1{font-size:34px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <!-- Pour mettre votre photo : remplacez JB par <img src="photo.jpg" alt="Joseph BIKECK"> -->
+    <div class="monogram" aria-hidden="true">JB</div>
+    <div>
+      <h1>Joseph <b>BIKECK</b></h1>
+      <p class="role sans">Administrateur du Travail et de la Prévoyance Sociale</p>
+      <p class="org sans">Chef de Bureau du Personnel Technique · Services du Contrôle Supérieur de l'Etat · Yaoundé, Cameroun</p>
+      <span class="badge sans">Chevalier de l'Ordre du Mérite Camerounais</span>
+      <span class="badge sans">Major de promotion – ENAM</span>
+      <span class="badge sans">18 ans dans la Fonction publique</span>
+      <span class="badge sans">Audit &amp; ingénierie RH</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc sans" aria-label="Sommaire">
+  <div class="wrap">
+    <a href="#profil">Profil</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#formation">Formation</a>
+    <a href="#interventions">Formations dispensées</a>
+    <a href="#distinction">Distinctions</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <section id="profil">
+    <div class="wrap">
+      <h2 class="sans">Profil</h2>
+      <p class="lead">Administrateur du Travail et de la Prévoyance Sociale, Joseph BIKECK est un cadre de l'administration publique camerounaise, spécialiste de l'audit et de l'ingénierie des ressources humaines. Il exerce depuis septembre 2020 aux Services du Contrôle Supérieur de l'Etat, à Yaoundé, où il est Chef de Bureau du Personnel Technique et chargé de la gestion des carrières des Auditeurs.</p>
+      <p>Entré dans la Fonction publique en juillet 2008, il compte dix-huit années d'expérience, d'abord dans l'administration du commerce, puis dans la gestion des ressources humaines et le contrôle de la gestion publique. Son expertise couvre l'audit social, la gestion stratégique des ressources humaines, le droit du travail, la prévoyance sociale, la conformité réglementaire et l'élaboration des instruments de gouvernance RH : règlements intérieurs, statuts du personnel, tableaux de bord sociaux.</p>
+      <p>Parallèlement à ses fonctions, il conçoit et anime des formations professionnelles et contribue, en qualité d'expert consultant, à des travaux d'ingénierie RH pour des organisations publiques et privées.</p>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <div class="wrap">
+      <h2 class="sans">Domaines d'expertise</h2>
+      <div class="chips sans">
+        <div class="chip"><strong>Audit social et audit de la GRH</strong><span>Recrutements, classifications, rémunération, carrière et droits à pension</span></div>
+        <div class="chip"><strong>Ingénierie des ressources humaines</strong><span>Gestion des carrières, planification des effectifs, suivi du climat social, automatisation des outils de pilotage</span></div>
+        <div class="chip"><strong>Instruments de gouvernance RH</strong><span>Règlements intérieurs, statuts du personnel, tableaux de bord sociaux</span></div>
+        <div class="chip"><strong>Droit du travail et dialogue social</strong><span>Relations professionnelles, conformité réglementaire</span></div>
+        <div class="chip"><strong>Prévoyance sociale</strong><span>Sécurité sociale, liquidation des droits à pension, contentieux</span></div>
+        <div class="chip"><strong>Contrôle de la gestion publique</strong><span>Chaîne solde, assainissement du fichier solde, audit des entreprises publiques</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <div class="wrap">
+      <h2 class="sans">Parcours professionnel</h2>
+      <ul class="timeline">
+        <li>
+          <div class="when sans">DEPUIS SEPTEMBRE 2020</div>
+          <div class="what">Services du Contrôle Supérieur de l'Etat (CONSUPE) – Yaoundé</div>
+          <div class="where sans">Chef de Bureau du Personnel Technique, Direction des Affaires Générales ; responsable de la gestion des carrières des Auditeurs. Interventions en administration des carrières, contrôle des opérations de la chaîne solde, dialogue social, assainissement du fichier solde et des personnels de l'Etat, modernisation institutionnelle et suivi de l'application des décisions du Conseil de Discipline Budgétaire et Financière.</div>
+        </li>
+        <li>
+          <div class="when sans">2017 – 2019</div>
+          <div class="what">Ecole Nationale d'Administration et de Magistrature (ENAM)</div>
+          <div class="where sans">Cycle A, section Administration du Travail – sorti major de promotion en décembre 2019</div>
+        </li>
+        <li>
+          <div class="when sans">2008 – 2017</div>
+          <div class="what">Ministère du Commerce – Région du Nord-Ouest</div>
+          <div class="where sans">Délégué Départemental du Commerce du Boyo ; Chef de Brigade départementale des contrôles et de la répression des fraudes de la Momo et de la Mezam. Régulation des marchés et protection du consommateur.</div>
+        </li>
+        <li>
+          <div class="when sans">7 JUILLET 2008</div>
+          <div class="what">Intégration dans la Fonction publique camerounaise</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="formation">
+    <div class="wrap">
+      <h2 class="sans">Formation</h2>
+      <div class="cards">
+        <div class="card"><span class="when sans">2024</span><h3>Certificat en Audit des entreprises publiques</h3><p>International Centre for Information Systems and Audit (ICISA), Inde – programme ITEC</p></div>
+        <div class="card"><span class="when sans">2019</span><h3>Diplôme de l'ENAM, cycle A – Administration du Travail</h3><p>Ecole Nationale d'Administration et de Magistrature, Yaoundé – major de promotion</p></div>
+        <div class="card"><span class="when sans">2013</span><h3>Master II en droit international et comparé de l'environnement</h3><p>Université de Limoges, France</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="interventions">
+    <div class="wrap">
+      <h2 class="sans">Formations conçues et animées</h2>
+      <div class="cards">
+        <div class="card" style="grid-column:1/-1">
+          <span class="when sans">OCTOBRE 2026</span>
+          <h3>Atelier « L'audit de la gestion des ressources humaines dans le secteur public »</h3>
+          <p>Cycle de cinq sessions destiné aux Inspecteurs et Contrôleurs d'Etat : cadre juridique et institutionnel de la GRH ; identification des risques en GRH ; audit des recrutements ; audit des classifications et de la rémunération ; audit de la carrière et des droits à pension.</p>
+        </div>
+        <div class="card"><h3>Droits et obligations des agents publics</h3><p>Statut, déontologie et responsabilités de l'agent public.</p></div>
+        <div class="card"><h3>Liquidation des droits à pension</h3><p>Constitution des dossiers et calcul des droits.</p></div>
+        <div class="card"><h3>Sécurité et hygiène au travail</h3><p>Prévention des risques professionnels.</p></div>
+        <div class="card"><h3>Contentieux de la prévoyance sociale</h3><p>Règlement des litiges en matière de sécurité sociale.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="distinction">
+    <div class="wrap">
+      <h2 class="sans">Distinctions</h2>
+      <div class="honour" style="margin-bottom:14px">
+        <div class="medal" aria-hidden="true">★</div>
+        <div>
+          <h3 style="margin:0 0 4px;font-size:19px">Chevalier de l'Ordre du Mérite Camerounais</h3>
+          <p style="margin:0;color:var(--ink-soft)" class="sans">Décerné par le Président de la République, le 20 mai 2025</p>
+        </div>
+      </div>
+      <div class="honour">
+        <div class="medal" aria-hidden="true">✦</div>
+        <div>
+          <h3 style="margin:0 0 4px;font-size:19px">Lettre de Félicitations</h3>
+          <p style="margin:0;color:var(--ink-soft)" class="sans">Du Ministre Délégué à la Présidence de la République chargé du Contrôle Supérieur de l'Etat – juin 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 class="sans">Contact professionnel</h2>
+      <p>Pour une collaboration, une mission d'expertise ou une formation en gestion des ressources humaines et audit social.</p>
+      <p class="sans">
+        <a class="btn" href="#">LinkedIn</a> <span class="todo">A COMPLETER : lien LinkedIn</span><br>
+        <a class="btn" href="#">Courriel</a> <span class="todo">A COMPLETER : adresse électronique professionnelle</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="sans">
+  <div class="wrap">© Joseph BIKECK – Yaoundé, Cameroun. Les informations de cette page sont présentées à titre personnel.</div>
+</footer>
+
+</body>
+</html>
